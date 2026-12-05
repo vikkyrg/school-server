@@ -33,7 +33,6 @@ const registerCrud = (path, handlers, { publicCreate = false, protectRead = fals
 
 registerCrud('/academics', academicHandlers);
 registerCrud('/faculty', facultyHandlers);
-registerCrud('/gallery', galleryHandlers);
 registerCrud('/gallery-categories', galleryCategoryHandlers);
 registerCrud('/events', eventHandlers);
 registerCrud('/announcements', announcementHandlers);

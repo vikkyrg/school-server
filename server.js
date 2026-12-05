@@ -9,6 +9,7 @@ import authRoutes from './routes/authRoutes.js';
 import uploadRoutes from './routes/uploadRoutes.js';
 import dashboardRoutes from './routes/dashboardRoutes.js';
 import contentRoutes from './routes/contentRoutes.js';
+import galleryRoutes from './routes/galleryRoutes.js';
 import resourceRoutes from './routes/resourceRoutes.js';
 
 dotenv.config();
@@ -42,6 +43,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/upload', uploadRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/content', contentRoutes);
+app.use('/api/gallery', galleryRoutes);
 app.use('/api', resourceRoutes);
 
 // Error Handling
